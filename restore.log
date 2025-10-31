@@ -1,0 +1,5 @@
+2025-09-23 16:34:52,489 - Existing secure_auditor.db removed
+2025-09-23 16:34:52,687 - Database restored from backups/secure_auditor_backup_2025-09-23_16-17-43.db
+2025-09-23 16:43:03,122 - Backup file backups/secure_auditor_backup_2025-09-23_16-17-43.db not found
+2025-09-23 18:18:34,631 - Existing secure_auditor.db removed
+2025-09-23 18:18:34,819 - Restore failed: output file already exists

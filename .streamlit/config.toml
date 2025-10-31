@@ -1,0 +1,4 @@
+[server]
+sslCertFile = "cert.pem"
+sslKeyFile = "key.pem"
+enableXsrfProtection = true

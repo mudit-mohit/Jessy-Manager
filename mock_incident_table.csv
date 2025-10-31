@@ -1,0 +1,19 @@
+incident_id,date,location,type,severity,status,root_cause,remarks
+101,2023-05-01 00:00:00.000000,Plant A,Fire,High,Open,Human Error,Explosion near tank
+102,2023-05-03 00:00:00.000000,Plant B,Slip,Medium,Closed,Lack of PPE,Worker slipped in hallway
+103,2023-06-15 00:00:00.000000,Plant A,Chemical,High,Investigating,Equipment Failure,Leak in pipe
+104,2023-07-02 00:00:00.000000,Plant C,Electrical,Low,Open,Training,Loose wire sparked
+5,,Plant A,Electrical,High,Closed,Equipment Failure,Auto-generated test entry
+6,,Plant B,Fire,Medium,Closed,Lack of PPE,Auto-generated test entry
+7,,Plant B,Slip,Low,Open,Lack of PPE,Auto-generated test entry
+8,,Plant C,Slip,Medium,Closed,Equipment Failure,Auto-generated test entry
+9,,Plant A,Electrical,Medium,Open,Training,Auto-generated test entry
+10,2025-07-17 00:19:32.153926,Plant A,Chemical,Low,Closed,Training,Auto-generated test entry
+11,2025-07-17 23:30:55.009727,Plant C,Electrical,Low,Closed,Human Error,Auto-generated test entry
+12,2025-09-17 12:49:18.612562,Plant A,Electrical,Medium,Closed,Training,Auto-generated test entry
+13,2025-09-25 10:58:35.458766,Plant B,Fire,Low,Closed,Training,Auto-generated test entry
+14,2025-09-26 16:15:19.523752,Plant C,Slip,High,Closed,Lack of PPE,Auto-generated test entry
+15,2025-09-29 12:09:54.224973,Plant B,Fire,Low,Closed,Equipment Failure,Auto-generated test entry
+16,2025-09-29 14:56:49.949693,Plant C,Electrical,Low,Open,Human Error,Auto-generated test entry
+17,2025-10-06 11:28:45.456336,Plant C,Fire,Low,Open,Equipment Failure,Auto-generated test entry
+18,2025-10-06 12:21:20.611030,Plant B,Slip,Medium,Closed,Lack of PPE,Auto-generated test entry

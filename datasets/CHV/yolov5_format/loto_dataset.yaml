@@ -1,0 +1,13 @@
+path: /Users/appdev/Downloads/jessy-manager/datasets/CHV/yolov5_format
+train: images/train
+val: images/valid
+test: images/test
+
+# Classes
+nc: 5  
+names: 
+  0: 'hard_hat'
+  1: 'safety_vest'
+  2: 'lockout_device'
+  3: 'tagout_tag'
+  4: 'person'

@@ -1,0 +1,12 @@
+Audit Area,Question,Compliant (Yes/No),Remarks
+PPE Compliance,Are all workers wearing helmets?,Yes,All complied
+PPE Compliance,Are safety goggles provided in chemical zones?,No,2 missing
+Fire Safety,Are fire extinguishers accessible?,Yes,N/A
+Fire Safety,Are fire drills conducted regularly?,No,Only once in 6 months
+Electrical Safety,Are all cables properly insulated?,Yes,Checked last week
+Electrical Safety,Are high-voltage areas marked?,Yes,Clear signage
+Training Records,Are training logs updated?,No,Pending for new joiners
+LOTO Compliance,Are LOTO devices used during maintenance?,Yes,Strictly followed
+LOTO Compliance,Are LOTO logs maintained?,No,Manual records missing
+Emergency Exit,Are emergency exits clearly marked?,Yes,Glow signs installed
+Emergency Exit,Are exit paths obstruction-free?,No,Boxes near back exit

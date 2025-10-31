@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['Lock', 'Lockout Tag']
+
+roboflow:
+  workspace: lockandtagrecognition
+  project: loto-recognition
+  version: 3
+  license: Private
+  url: https://universe.roboflow.com/lockandtagrecognition/loto-recognition/dataset/3

@@ -1,0 +1,8 @@
+path: /Users/appdev/Downloads/jessy-manager/datasets/CHV/yolov5_format
+train: images/train
+val: images/valid  # Changed from 'val' to 'valid' to match your folder structure
+test: images/test
+
+# Number of classes
+nc: 6
+names: [ 'person', 'helmet-white', 'helmet-yellow', 'helmet-blue', 'helmet-red', 'vest' ]
